@@ -4,7 +4,7 @@ import { paths } from '@/config/paths';
 import { ProjectsRow, projects } from '@/features/projects';
 
 export default function FeaturedProjectsSection() {
-  const featured = projects.slice(0, 4);
+  const featured = projects.slice(0, 5);
 
   return (
     <section className="py-16">

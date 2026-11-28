@@ -23,12 +23,7 @@ export const ProjectMarquee = ({ marquee, title, className = ''}: ProjectMarquee
   // Display a label on top of the generic marquee.
   return (
     <div className={`relative overflow-hidden bg-bg-elevated ${className}`}>
-      <svg
-        aria-hidden="true"
-        viewBox="0 0 400 240"
-        preserveAspectRatio="xMidYMid slice"
-        className="h-full w-full"
-      >
+      <svg aria-hidden="true" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" className="h-full w-full">
         <MarqueePattern variant={marquee.variant} />
       </svg>
       {marquee.label && (

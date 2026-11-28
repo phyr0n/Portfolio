@@ -28,7 +28,7 @@ export default function ProjectsRow({ projects }: ProjectsRowProps) {
     <div>
       {/* Left edge lines up with PageContainer's content; the row runs on to the screen's right edge. */}
       <div className="pl-6 sm:pl-[max(1.5rem,calc((100vw-100rem)/2+1.5rem))]">
-        <div ref={scrollerRef} className="flex snap-x snap-mandatory gap-6 overflow-x-auto pr-6 pb-4 [scrollbar-width:thin]">
+        <div ref={scrollerRef} className="flex snap-x snap-mandatory gap-6 overflow-x-auto pr-6 pb-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {projects.map((project) => (
             <ProjectCard key={project.id} project={project} />
           ))}
