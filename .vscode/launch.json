@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug in Chrome",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "yarn dev",
+      // Turn off coloured output, otherwise colour codes stop the pattern below from matching.
+      "env": { "NO_COLOR": "1" },
+      "serverReadyAction": {
+        "action": "debugWithChrome",
+        "pattern": "Local: +(http\\S+)",
+        "uriFormat": "%s",
+        "killOnServerStop": true
+      }
+    },
+    {
+      "name": "Debug in Chrome (--host)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "yarn dev --host",
+      "env": { "NO_COLOR": "1" },
+      "serverReadyAction": {
+        "action": "debugWithChrome",
+        "pattern": "Local: +(http\\S+)",
+        "uriFormat": "%s",
+        "killOnServerStop": true
+      }
+    }
+  ]
+}
