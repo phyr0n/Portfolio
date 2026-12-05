@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 
 import { paths } from '@/config/paths';
 import type { Project } from '@/features/projects/types/project';
+import formatPeriod from '@/features/projects/utils/format-period';
 import { ProjectMarquee } from './project-marquee';
 import ProjectStatusBadge from './ProjectStatusBadge';
 
@@ -31,11 +32,12 @@ export default function ProjectCard({ project, className = '' }: ProjectCardProp
           {project.summary}
         </p>
 
-        <div className="mt-5 flex items-center justify-between gap-3">
-          <span className="text-xs text-text-muted">
-            {project.role} · {project.year}
-          </span>
-          <ProjectStatusBadge status={project.status} />
+        <div className="mt-5 flex items-end justify-between gap-3">
+          <div className="flex min-w-0 flex-col gap-0.5 text-xs text-text-muted">
+            <span>{project.role}</span>
+            {project.period && <span>{formatPeriod(project.period, 'short')}</span>}
+          </div>
+          <ProjectStatusBadge status={project.status} className="shrink-0" />
         </div>
       </div>
     </Link>

@@ -3,6 +3,7 @@ import { paths } from '@/config/paths';
 import Markdown from '@/components/ui/Markdown';
 import PageContainer from '@/components/layout/PageContainer';
 import { getProjectById, projects } from '@/features/projects/data/projects';
+import formatPeriod from '@/features/projects/utils/format-period';
 import { ProjectMarquee } from './project-marquee';
 import ProjectMediaCarousel from './ProjectMediaCarousel';
 import ProjectStatusBadge from './ProjectStatusBadge';
@@ -73,10 +74,12 @@ export default function ProjectDetailRoute() {
                 <dt className="label-caps">Role</dt>
                 <dd className="mt-1 text-text">{project.role}</dd>
               </div>
-              <div>
-                <dt className="label-caps">Year</dt>
-                <dd className="mt-1 text-text">{project.year}</dd>
-              </div>
+              {project.period && (
+                <div>
+                  <dt className="label-caps">Dates</dt>
+                  <dd className="mt-1 text-text">{formatPeriod(project.period)}</dd>
+                </div>
+              )}
             </dl>
           </div>
         </header>

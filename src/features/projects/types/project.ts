@@ -14,6 +14,12 @@ export type ProjectMediaItem =
   | { kind: 'video'; src: string; source: 'local'; alt?: string }
   | { kind: 'video'; src: string; source: 'youtube'; alt?: string };
 
+/** When I worked on the project. Leave out `end` if I'm still working on it. */
+export type ProjectPeriod = {
+  start: string;
+  end?: string;
+};
+
 export type ProjectSection = {
   heading: string;
   body: string;
@@ -26,7 +32,7 @@ export type Project = {
   category: ProjectCategory;
   summary: string;
   role: string;
-  year: string;
+  period?: ProjectPeriod;
   status: ProjectStatus;
   marquee: MarqueeArt;
   media?: ProjectMediaItem[];

@@ -2,26 +2,6 @@ import type { Project } from '@/features/projects/types/project';
 
 export const projects: Project[] = [
   {
-    id: 'project-five',
-    title: 'NDA\'d Project',
-    company: 'Tanglewood Games Ltd.',
-    category: 'professional',
-    summary:
-      'Collaborating with an external partner on an Unreal Engine 5 project.',
-    role: 'Intermediate Engineer',
-    year: '????',
-    status: 'in-development',
-    marquee: { variant: 'rings', label: '[NDA]' },
-    skills: ['Unreal Engine 5'],
-    sections: [
-      {
-        heading: 'Overview',
-        body: 'I am currently bound by a non-disclosure agreement (NDA) which covers an Unreal Engine 5 project developed by an external partner. \
-        The details of this project cannot be discussed.',
-      }
-    ]
-  },
-  {
     id: 'senua',
     title: 'Senua',
     company: 'Ninja Theory Ltd.',
@@ -29,9 +9,9 @@ export const projects: Project[] = [
     summary:
       'A Celtic warrior is trapped between life and death in a fractured vision of purgatory. In an action‑adventure set in the Hellblade universe, Senua fights to reach the afterlife and reunite with those she loved and lost, battling forces that threaten all she believes in.',
     role: 'SmartTools Ninja',
-    year: '2027',
-    status: 'in-development',
-    marquee: { variant: 'blocks', imageUrl: '/projects/art/senua/senua.jpg', label: '[Codename]' },
+    period: { start: '2024-07', end: '2026-08' },
+    status: 'cancelled',
+    marquee: { variant: 'blocks', imageUrl: '/projects/art/senua/senua.jpg' },
     media: [
       { kind: 'image', src: '/projects/art/senua/senua.jpg', alt: 'Slide 1' },
       { kind: 'image', src: '/projects/art/senua/screenshot.jpg', alt: 'Slide 2' },
@@ -46,8 +26,12 @@ export const projects: Project[] = [
         body: '*"Senua is a single player action-adventure game and a bold new chapter in Senua’s story. It builds on the emotional depth and cinematic presentation of the Hellblade series, while expanding the gameplay with varied and exciting tactical combat — including encounters against multiple enemies with multiple weapons — alongside exploration, puzzle-solving and greater player agency. Designed for both longtime Hellblade fans and players new to Senua’s world, the game is set within a fantastical, evolving reality shaped by her perception, and delivers an action and gameplay focused journey that expands on the heart of the franchise."*',
       },
       {
-        heading: 'Overview',
-        body: 'To be written.',
+        heading: "Overview",
+        body: ""
+      },
+      {
+        heading: 'Cancellation',
+        body: "On Monday 15 June 2026 - eight days after we debuted the announcement trailer for the project - we were informed by our studio head that Xbox management intended to shut the studio down. Following this announcement, multiple offers to acquire the studio were made by unnamed parties. I left Ninja Theory on Friday 14 August to pursue another opportunity. On Tuesday 22 September, two separate deals to secure the studio's future had fallen through and redundancy notices were issued to all staff.",
       }
     ],
     links: [
@@ -65,7 +49,7 @@ export const projects: Project[] = [
     summary:
       'The Insight Project, an ambitious combination of technology, game design and clinical neuroscience brought together with the aim of generating strategies to alleviate mental distress. Developed by Ninja Theory in collaboration with Professor Paul Fletcher of University of Cambridge.',
     role: 'SmartTools Ninja',
-    year: '2024',
+    period: { start: '2021-07', end: '2024-08' },
     status: 'released',
     marquee: { variant: 'rings', imageUrl: '/projects/art/insight/insight.jpg', label: '[Codename]' },
     category: 'professional',
@@ -89,7 +73,7 @@ export const projects: Project[] = [
     summary:
     'Project: MARA will be a real-world and grounded representation of mental terror, based on real lived experience accounts and in-depth research with the aim of recreating the horrors of the mind as accurately and realistically as possible.',
     role: 'SmartTools Ninja',
-    year: '2024',
+    period: { start: '2021-07', end: '2024-07' },
     status: 'cancelled',
     marquee: { variant: 'diagonal', imageUrl: '/projects/art/mara/mara-stairs.jpg', label: '[Codename]' },
     category: 'professional',
@@ -109,7 +93,7 @@ export const projects: Project[] = [
     summary:
       'The sequel to the award winning Hellblade: Senua’s Sacrifice, Senua returns in a brutal journey of survival through the myth and torment of Viking Iceland. Intent on saving those who have fallen victim to the horrors of tyranny, Senua faces a battle of overcoming the darkness within and without.',
     role: 'SmartTools Ninja',
-    year: '2024',
+    period: { start: '2021-07', end: '2025-12' },
     status: 'released',
     marquee: { variant: 'blocks', imageUrl: '/projects/art/hellblade2/hellblade2enhanced.jpg', label: '' },
     category: 'professional',
@@ -130,7 +114,7 @@ export const projects: Project[] = [
   //   summary:
   //     'Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil.',
   //   role: '[Your role on this project]',
-  //   year: '[Year]',
+  //   period: { start: '[YYYY-MM]', end: '[YYYY-MM]' },
   //   status: 'cancelled',
   //   marquee: { variant: 'diagonal', label: '[Codename]' },
   //   skills: ['[Language]', '[Engine]'],
