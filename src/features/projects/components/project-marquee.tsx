@@ -14,7 +14,7 @@ export const ProjectMarquee = ({ marquee, title, className = ''}: ProjectMarquee
         <img
           src={marquee.imageUrl}
           alt={`${title} — key art`}
-          className={`h-full w-full object-cover`}
+          className="h-full w-full object-cover transition-transform duration-300 ease-out motion-safe:group-hover:scale-105 motion-safe:group-focus-visible:scale-105"
         />
       </div>
     );
