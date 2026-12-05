@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import IconButton from '@/components/ui/IconButton';
 import { ChevronLeftIcon, ChevronRightIcon } from '@/components/ui/icons';
 import type { ProjectMediaItem } from '@/features/projects/types/project';
 import { MarqueePattern } from './project-marquee';
@@ -196,22 +197,12 @@ export default function ProjectMediaCarousel({ items, title, className = '' }: P
 
       {items.length > 1 && (
         <>
-          <button
-            type="button"
-            onClick={prev}
-            aria-label="Previous media"
-            className="absolute top-1/2 left-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-border bg-bg/80 text-text backdrop-blur transition-colors hover:border-accent hover:text-accent"
-          >
+          <IconButton onClick={prev} aria-label="Previous media" className="absolute top-1/2 left-3 -translate-y-1/2 bg-bg/80 backdrop-blur">
             <ChevronLeftIcon />
-          </button>
-          <button
-            type="button"
-            onClick={next}
-            aria-label="Next media"
-            className="absolute top-1/2 right-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-border bg-bg/80 text-text backdrop-blur transition-colors hover:border-accent hover:text-accent"
-          >
+          </IconButton>
+          <IconButton onClick={next} aria-label="Next media" className="absolute top-1/2 right-3 -translate-y-1/2 bg-bg/80 backdrop-blur">
             <ChevronRightIcon />
-          </button>
+          </IconButton>
 
           <div className="mt-3 flex justify-center gap-2">
             {items.map((item, i) => (

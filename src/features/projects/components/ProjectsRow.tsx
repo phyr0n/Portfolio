@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import PageContainer from '@/components/layout/PageContainer';
+import IconButton from '@/components/ui/IconButton';
 import { ChevronLeftIcon, ChevronRightIcon } from '@/components/ui/icons';
 import type { Project } from '@/features/projects/types/project';
 import ProjectCard from './ProjectCard';
@@ -37,22 +38,12 @@ export default function ProjectsRow({ projects }: ProjectsRowProps) {
       </div>
 
       <PageContainer className="mt-4 flex justify-end gap-2">
-        <button
-          type="button"
-          onClick={() => scrollByAmount(-360)}
-          aria-label="Scroll projects left"
-          className="flex h-9 w-9 items-center justify-center border border-border text-text transition-colors hover:border-accent hover:text-accent"
-        >
+        <IconButton onClick={() => scrollByAmount(-360)} aria-label="Scroll projects left">
           <ChevronLeftIcon />
-        </button>
-        <button
-          type="button"
-          onClick={() => scrollByAmount(360)}
-          aria-label="Scroll projects right"
-          className="flex h-9 w-9 items-center justify-center border border-border text-text transition-colors hover:border-accent hover:text-accent"
-        >
+        </IconButton>
+        <IconButton onClick={() => scrollByAmount(360)} aria-label="Scroll projects right">
           <ChevronRightIcon />
-        </button>
+        </IconButton>
       </PageContainer>
     </div>
   );
