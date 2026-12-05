@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { ChevronLeftIcon, ChevronRightIcon } from '@/components/ui/icons';
 import type { ProjectMediaItem } from '@/features/projects/types/project';
 import { MarqueePattern } from './project-marquee';
 
@@ -201,9 +202,7 @@ export default function ProjectMediaCarousel({ items, title, className = '' }: P
             aria-label="Previous media"
             className="absolute top-1/2 left-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-border bg-bg/80 text-text backdrop-blur transition-colors hover:border-accent hover:text-accent"
           >
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M15 5 8 12l7 7" />
-            </svg>
+            <ChevronLeftIcon />
           </button>
           <button
             type="button"
@@ -211,9 +210,7 @@ export default function ProjectMediaCarousel({ items, title, className = '' }: P
             aria-label="Next media"
             className="absolute top-1/2 right-3 flex h-9 w-9 -translate-y-1/2 items-center justify-center border border-border bg-bg/80 text-text backdrop-blur transition-colors hover:border-accent hover:text-accent"
           >
-            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
-              <path d="m9 5 7 7-7 7" />
-            </svg>
+            <ChevronRightIcon />
           </button>
 
           <div className="mt-3 flex justify-center gap-2">

@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import PageContainer from '@/components/layout/PageContainer';
+import { ChevronLeftIcon, ChevronRightIcon } from '@/components/ui/icons';
 import type { Project } from '@/features/projects/types/project';
 import ProjectCard from './ProjectCard';
 
@@ -42,9 +43,7 @@ export default function ProjectsRow({ projects }: ProjectsRowProps) {
           aria-label="Scroll projects left"
           className="flex h-9 w-9 items-center justify-center border border-border text-text transition-colors hover:border-accent hover:text-accent"
         >
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M15 5 8 12l7 7" />
-          </svg>
+          <ChevronLeftIcon />
         </button>
         <button
           type="button"
@@ -52,9 +51,7 @@ export default function ProjectsRow({ projects }: ProjectsRowProps) {
           aria-label="Scroll projects right"
           className="flex h-9 w-9 items-center justify-center border border-border text-text transition-colors hover:border-accent hover:text-accent"
         >
-          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round">
-            <path d="m9 5 7 7-7 7" />
-          </svg>
+          <ChevronRightIcon />
         </button>
       </PageContainer>
     </div>
